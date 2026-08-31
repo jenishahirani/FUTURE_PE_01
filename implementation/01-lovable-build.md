@@ -589,3 +589,15 @@ Prioritize visual storytelling, clarity, trust, local discoverability and conver
 Do not ask for unnecessary clarification. Make sensible design decisions using the verified information above while clearly avoiding unsupported business claims.
 
 From <https://chatgpt.com/c/6a9594a5-0f84-83e8-a698-9acedfc884fc> 
+
+
+## Lovable Project
+
+https://lovable.dev/chats/e95a8594-dd4c-4554-8d4d-ed17745063a7?artifact=project%3Ac86da470-4b30-4eca-a6e4-0fa9162ba304
+
+
+## Published Website
+
+https://beans-beyond-bloom.lovable.app
+
+
